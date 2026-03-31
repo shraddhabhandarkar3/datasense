@@ -1,0 +1,16 @@
+setuptools<70
+fastapi
+uvicorn
+python-multipart
+pandas
+duckdb
+ydata-profiling
+google-genai
+python-dotenv
+weasyprint
+openpyxl
+lxml
+flaml[automl]
+scikit-learn
+xgboost
+lightgbm

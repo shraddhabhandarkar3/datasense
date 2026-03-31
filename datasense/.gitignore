@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+venv/
+env/
+.env
+
+# MacOS 
+.DS_Store
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Build and IDE 
+dist/
+build/
+.vscode/
+.idea/
